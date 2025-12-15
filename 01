@@ -1,0 +1,17 @@
+firma-webseiten/
+│
+├── index.html        ← Startseite (WICHTIG)
+│
+├── pages/
+│   ├── seite1.html
+│   ├── seite2.html
+│   └── excel.html
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── app.js
+│   └── img/
+│
+└── README.md
